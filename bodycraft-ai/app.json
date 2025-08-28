@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "bodycraft-ai",
+    "slug": "bodycraft-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "La fotocamera viene utilizzata per la scansione corporea 3D e il feedback tecnico.",
+        "NSPhotoLibraryAddUsageDescription": "Salvataggio di immagini/video degli esercizi per analisi.",
+        "NSMotionUsageDescription": "I sensori di movimento supportano il feedback in tempo reale durante gli esercizi."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "BODY_SENSORS"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
